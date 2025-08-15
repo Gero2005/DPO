@@ -1,0 +1,13 @@
+tipo:diesel:4:110.0
+tipo:extra:8:100.0
+tipo:corriente:5:120.0
+tipo:ultra:10:70.0
+surtidor:Ernesto:diesel:0.0:extra:0.0:corriente:0.0:ultra:0.0
+surtidor:Julio:diesel:0.0:extra:0.0:corriente:0.0:ultra:0.0
+surtidor:Ernesto:diesel:0.0:extra:0.0:corriente:0.0:ultra:0.0
+surtidor:Julio:diesel:0.0:extra:0.0:corriente:0.0:ultra:0.0
+empleado:Rodrigo:0
+empleado:Alberto:0
+empleado:Julio:0
+empleado:Ernesto:0
+empleado:Julian:0
